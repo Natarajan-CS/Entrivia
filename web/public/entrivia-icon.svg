@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="46" viewBox="0 0 48 46" fill="none">
+  <defs>
+    <linearGradient id="entriviaGradient" x1="7" y1="4" x2="41" y2="43" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE259"/>
+      <stop offset="0.5" stop-color="#FF9A32"/>
+      <stop offset="1" stop-color="#FF6A00"/>
+    </linearGradient>
+  </defs>
+  <path d="M13 8.5 32 4.5C36.5 3.6 40 6.6 40 11V35C40 39.5 36.8 42.4 32.4 41.6L13 38.2V8.5Z" stroke="url(#entriviaGradient)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M18 12.5H31M18 23H29M18 33.5H31" stroke="url(#entriviaGradient)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M3.5 23H18M12 17L18 23L12 29" stroke="#FFF3CF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

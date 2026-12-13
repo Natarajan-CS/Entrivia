@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / FastAPI backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Web / Expo mobile
+node_modules/
+dist/
+.expo/
+.expo-test-dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,93 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #FFFFFF;
+  background: #0D0D0F;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  /* Background colors */
+  --bg-primary: #0D0D0F;
+  --bg-card: #1A1A1E;
+
+  /* Text colors */
+  --text-primary: #FFFFFF;
+  --text-secondary: #B5B5BC;
+
+  /* Gradient colors */
+  --accent-yellow: #FFE259;
+  --accent-orange: #FF6A00;
+
+  --primary-gradient: linear-gradient(
+    110deg,
+    #FFE259 0%,
+    #FF9A32 50%,
+    #FF6A00 100%
+  );
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg-primary);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: var(--primary-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Gradient buttons */
+.gradient-button {
+  background: var(--primary-gradient);
+  color: #151515;
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gradient-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(255, 154, 50, 0.2);
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #FFE259;
+  color: #151515;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
